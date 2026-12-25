@@ -12,3 +12,4 @@ One player hosts and shares a five-letter code or invite link. Browsers connect 
 - The sea is computed from a shared clock, so it is the same for everyone.
 - If the host leaves, the game ends.
 - Some pairs of networks cannot connect directly. The host can then add a TURN relay under Settings, Party, Relay. Guests need nothing. The login is kept in the host's browser, never in this repo.
+- On the same Wi-Fi, a join can fail because browsers hide local addresses behind names that some routers drop. Settings, Party, "Same Wi-Fi, but it will not connect" briefly asks for the microphone, which makes the browser show the real address. No audio is recorded or sent.
