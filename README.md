@@ -11,5 +11,6 @@ One player hosts and shares a five-letter code or invite link. Browsers connect 
 - Each player simulates their own salamander. The host simulates rivals and weather.
 - The sea is computed from a shared clock, so it is the same for everyone.
 - If the host leaves, the game ends.
-- Some pairs of networks cannot connect directly. The host can then add a TURN relay under Settings, Party, Relay. Guests need nothing. The login is kept in the host's browser, never in this repo.
+- Some pairs of networks cannot connect directly. The host can then add a TURN relay under Settings, Party, Relay. The login is kept in the host's browser, never in this repo. Invite links copied while a relay is on carry the login for the guest too, so share them only with people you play with.
 - On the same Wi-Fi, a join can fail because browsers hide local addresses behind names that some routers drop. Settings, Party, "Same Wi-Fi, but it will not connect" briefly asks for the microphone, which makes the browser show the real address. No audio is recorded or sent.
+- When a join fails, the guest's device sends a short connection log to the host through the matchmaker. Settings, Party, Copy report shows both sides.
