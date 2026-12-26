@@ -4,6 +4,11 @@ A browser arcade game: glowing salamanders surf leaves through a dark cave and s
 
 Everything is in `index.html`. There is no build step. Serve the folder with any static server, or push it and turn on GitHub Pages.
 
+## Maps
+
+- **The Cave** (`#cave`): one sea under a stone roof. Solo or party.
+- **The Drift** (`#void`): globs of water floating in a void, each with its own gravity and waves. Dive through them, ride a tendril between them, shoot down wingkin. Solo only.
+
 ## Multiplayer
 
 One player hosts and shares a five-letter code or invite link. Browsers connect directly to the host with WebRTC. [PeerJS](https://peerjs.com)'s free public broker introduces them to each other, and carries no game traffic.
